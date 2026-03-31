@@ -17,9 +17,7 @@ const DEFAULT_JSON_HEADERS: HeadersInit = {
   "Content-Type": "application/json"
 };
 
-const API_BASE_URL =
-  (import.meta as ImportMeta & { env?: Record<string, string | undefined> }).env
-    ?.VITE_API_BASE_URL ?? "";
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "";
 
 const unwrapDataEnvelope = <T>(value: unknown): T => {
   if (

@@ -15,5 +15,6 @@ export const env = {
   port: Number(process.env.PORT ?? 4000),
   databaseUrl: process.env.DATABASE_URL as string,
   jwtSecret: process.env.JWT_SECRET as string,
-  bcryptSaltRounds: Number(process.env.BCRYPT_SALT_ROUNDS ?? 10)
+  bcryptSaltRounds: Number(process.env.BCRYPT_SALT_ROUNDS ?? 10),
+  allowedOrigins: process.env.ALLOWED_ORIGINS ? process.env.ALLOWED_ORIGINS.split(",") : ["*"]
 };
